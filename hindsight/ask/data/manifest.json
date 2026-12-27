@@ -1,0 +1,651 @@
+{
+ "months": [
+  "2010-01",
+  "2010-02",
+  "2010-03",
+  "2010-04",
+  "2010-05",
+  "2010-06",
+  "2010-07",
+  "2010-08",
+  "2010-09",
+  "2010-10",
+  "2010-11",
+  "2010-12",
+  "2011-01",
+  "2011-02",
+  "2011-03",
+  "2011-04",
+  "2011-05",
+  "2011-06",
+  "2011-07",
+  "2011-08",
+  "2011-09",
+  "2011-10",
+  "2011-11",
+  "2011-12",
+  "2012-01",
+  "2012-02",
+  "2012-03",
+  "2012-04",
+  "2012-05",
+  "2012-06",
+  "2012-07",
+  "2012-08",
+  "2012-09",
+  "2012-10",
+  "2012-11",
+  "2012-12",
+  "2013-01",
+  "2013-02",
+  "2013-03",
+  "2013-04",
+  "2013-05",
+  "2013-06",
+  "2013-07",
+  "2013-08",
+  "2013-09",
+  "2013-10",
+  "2013-11",
+  "2013-12",
+  "2014-01",
+  "2014-02",
+  "2014-03",
+  "2014-04",
+  "2014-05",
+  "2014-06",
+  "2014-07",
+  "2014-08",
+  "2014-09",
+  "2014-10",
+  "2014-11",
+  "2014-12",
+  "2015-01",
+  "2015-02",
+  "2015-03",
+  "2015-04",
+  "2015-05",
+  "2015-06",
+  "2015-07",
+  "2015-08",
+  "2015-09",
+  "2015-10",
+  "2015-11",
+  "2015-12",
+  "2016-01",
+  "2016-02",
+  "2016-03",
+  "2016-04",
+  "2016-05",
+  "2016-06",
+  "2016-07",
+  "2016-08",
+  "2016-09",
+  "2016-10",
+  "2016-11",
+  "2016-12",
+  "2017-01",
+  "2017-02",
+  "2017-03",
+  "2017-04",
+  "2017-05",
+  "2017-06",
+  "2017-07",
+  "2017-08",
+  "2017-09",
+  "2017-10",
+  "2017-11",
+  "2017-12",
+  "2018-01",
+  "2018-02",
+  "2018-03",
+  "2018-04",
+  "2018-05",
+  "2018-06",
+  "2018-07",
+  "2018-08",
+  "2018-09",
+  "2018-10",
+  "2018-11",
+  "2018-12",
+  "2019-01",
+  "2019-02",
+  "2019-03",
+  "2019-04",
+  "2019-05",
+  "2019-06",
+  "2019-07",
+  "2019-08",
+  "2019-09",
+  "2019-10",
+  "2019-11",
+  "2019-12",
+  "2020-01",
+  "2020-02",
+  "2020-03",
+  "2020-04",
+  "2020-05",
+  "2020-06",
+  "2020-07",
+  "2020-08",
+  "2020-09",
+  "2020-10",
+  "2020-11",
+  "2020-12",
+  "2021-01",
+  "2021-02",
+  "2021-03",
+  "2021-04",
+  "2021-05",
+  "2021-06",
+  "2021-07",
+  "2021-08",
+  "2021-09",
+  "2021-10",
+  "2021-11",
+  "2021-12",
+  "2022-01",
+  "2022-02",
+  "2022-03",
+  "2022-04",
+  "2022-05",
+  "2022-06",
+  "2022-07",
+  "2022-08",
+  "2022-09",
+  "2022-10",
+  "2022-11",
+  "2022-12",
+  "2023-01",
+  "2023-02",
+  "2023-03",
+  "2023-04",
+  "2023-05",
+  "2023-06",
+  "2023-07",
+  "2023-08",
+  "2023-09",
+  "2023-10",
+  "2023-11",
+  "2023-12",
+  "2024-01",
+  "2024-02",
+  "2024-03",
+  "2024-04",
+  "2024-05",
+  "2024-06",
+  "2024-07",
+  "2024-08",
+  "2024-09",
+  "2024-10",
+  "2024-11",
+  "2024-12",
+  "2025-01",
+  "2025-02",
+  "2025-03",
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-07",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "about": "Prices and filings are from the SEC and cover 8,038 US companies, including 4,083 that have since disappeared. Everything counts from the day after it was filed.",
+ "people": "Founders are covered about evenly up to 2020, from annual reports. After that, and for ages throughout, companies still around are better covered.",
+ "headcount": "It comes from annual reports in 2010, 2014, 2018 and 2020 and today's lists, and is worked out from the company's costs in between.",
+ "fields": {
+  "sector": {
+   "file": "sector.bin",
+   "group": "Company",
+   "unit": "text",
+   "about": "Broad industry, from the SEC's industry code",
+   "kind": "cat",
+   "values": [
+    "Consumer",
+    "Energy",
+    "Financials",
+    "Food and Staples",
+    "Healthcare",
+    "Industrials",
+    "Materials",
+    "Media and Telecom",
+    "Real Estate",
+    "Technology",
+    "Utilities"
+   ]
+  },
+  "tech": {
+   "file": "tech.bin",
+   "group": "Company",
+   "unit": "yes/no",
+   "about": "Software, computers, chips, electronics or communications equipment",
+   "kind": "bool"
+  },
+  "industry_code": {
+   "file": "industry_code.bin",
+   "group": "Company",
+   "unit": "number",
+   "about": "The SEC's four-digit industry code",
+   "kind": "num"
+  },
+  "founded": {
+   "file": "founded.bin",
+   "group": "Company",
+   "unit": "year",
+   "about": "Year the company was founded. Known for about half, mostly ones with an IPO since 1975",
+   "kind": "num"
+  },
+  "company_age": {
+   "file": "company_age.bin",
+   "group": "Company",
+   "unit": "years",
+   "about": "Years since it was founded",
+   "kind": "num"
+  },
+  "listed_years": {
+   "file": "listed_years.bin",
+   "group": "Company",
+   "unit": "years",
+   "about": "Years since its first price here. The data starts in 2010",
+   "kind": "num"
+  },
+  "employees": {
+   "file": "employees.bin",
+   "group": "Company",
+   "unit": "people",
+   "about": "From annual reports up to 2020 and today's count, carried between them by its costs. Estimated where neither exists",
+   "kind": "num"
+  },
+  "ceo.gender": {
+   "file": "ceo_gender.bin",
+   "group": "People",
+   "unit": "text",
+   "about": "male or female",
+   "kind": "cat",
+   "values": [
+    "female",
+    "male"
+   ]
+  },
+  "ceo.founder": {
+   "file": "ceo_founder.bin",
+   "group": "People",
+   "unit": "yes/no",
+   "about": "The CEO founded the company, according to its annual reports, a job title or Wikidata",
+   "kind": "bool"
+  },
+  "ceo.age": {
+   "file": "ceo_age.bin",
+   "group": "People",
+   "unit": "years",
+   "about": "CEO's age that year",
+   "kind": "num"
+  },
+  "ceo.age_at_founding": {
+   "file": "ceo_age_at_founding.bin",
+   "group": "People",
+   "unit": "years",
+   "about": "How old the CEO was when the company was founded. Below zero if not born yet",
+   "kind": "num"
+  },
+  "ceo.years": {
+   "file": "ceo_years.bin",
+   "group": "People",
+   "unit": "years",
+   "about": "Years since they first showed up as CEO",
+   "kind": "num"
+  },
+  "price": {
+   "file": "price.bin",
+   "group": "Trading",
+   "unit": "$",
+   "about": "Share price at the month's end",
+   "kind": "num"
+  },
+  "market_cap": {
+   "file": "market_cap.bin",
+   "group": "Trading",
+   "unit": "$",
+   "about": "What all its shares are worth",
+   "kind": "num"
+  },
+  "size_group": {
+   "file": "size_group.bin",
+   "group": "Trading",
+   "unit": "0 to 9",
+   "about": "Size compared with every other company that month. 9 is the largest tenth",
+   "kind": "num"
+  },
+  "return_1m": {
+   "file": "return_1m.bin",
+   "group": "Trading",
+   "unit": "%",
+   "about": "Return over the past month",
+   "kind": "num"
+  },
+  "return_6m": {
+   "file": "return_6m.bin",
+   "group": "Trading",
+   "unit": "%",
+   "about": "Return over the past six months",
+   "kind": "num"
+  },
+  "return_12m": {
+   "file": "return_12m.bin",
+   "group": "Trading",
+   "unit": "%",
+   "about": "Return over the past twelve months",
+   "kind": "num"
+  },
+  "volatility": {
+   "file": "volatility.bin",
+   "group": "Trading",
+   "unit": "%",
+   "about": "How much its monthly return swings, over the past year",
+   "kind": "num"
+  },
+  "from_high": {
+   "file": "from_high.bin",
+   "group": "Trading",
+   "unit": "%",
+   "about": "How far it sits below its highest month-end price of the past year",
+   "kind": "num"
+  },
+  "failed_shares": {
+   "file": "failed_shares.bin",
+   "group": "Trading",
+   "unit": "%",
+   "about": "Shares sold but not delivered on a typical day, out of all shares",
+   "kind": "num"
+  },
+  "revenue": {
+   "file": "revenue.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Sales",
+   "kind": "num"
+  },
+  "gross_profit": {
+   "file": "gross_profit.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Sales minus what the goods cost",
+   "kind": "num"
+  },
+  "operating_income": {
+   "file": "operating_income.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Profit from running the business",
+   "kind": "num"
+  },
+  "net_income": {
+   "file": "net_income.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Profit after everything",
+   "kind": "num"
+  },
+  "operating_cash": {
+   "file": "operating_cash.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Cash the business brought in",
+   "kind": "num"
+  },
+  "capex": {
+   "file": "capex.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Spent on buildings and equipment",
+   "kind": "num"
+  },
+  "free_cash_flow": {
+   "file": "free_cash_flow.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Cash brought in, minus buildings and equipment",
+   "kind": "num"
+  },
+  "research": {
+   "file": "research.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Research and development",
+   "kind": "num"
+  },
+  "overhead": {
+   "file": "overhead.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Selling and office costs",
+   "kind": "num"
+  },
+  "advertising": {
+   "file": "advertising.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Advertising",
+   "kind": "num"
+  },
+  "stock_pay": {
+   "file": "stock_pay.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Pay handed out as shares",
+   "kind": "num"
+  },
+  "buybacks": {
+   "file": "buybacks.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Spent buying its own shares",
+   "kind": "num"
+  },
+  "shares_sold": {
+   "file": "shares_sold.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Raised by selling new shares",
+   "kind": "num"
+  },
+  "dividends_paid": {
+   "file": "dividends_paid.bin",
+   "group": "Past year",
+   "unit": "$",
+   "about": "Paid to shareholders",
+   "kind": "num"
+  },
+  "cash": {
+   "file": "cash.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Cash and short-term investments",
+   "kind": "num"
+  },
+  "debt": {
+   "file": "debt.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Money borrowed",
+   "kind": "num"
+  },
+  "assets": {
+   "file": "assets.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Everything it owns",
+   "kind": "num"
+  },
+  "liabilities": {
+   "file": "liabilities.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Everything it owes",
+   "kind": "num"
+  },
+  "equity": {
+   "file": "equity.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Assets minus liabilities",
+   "kind": "num"
+  },
+  "current_assets": {
+   "file": "current_assets.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Assets it can use within a year",
+   "kind": "num"
+  },
+  "current_liabilities": {
+   "file": "current_liabilities.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Bills due within a year",
+   "kind": "num"
+  },
+  "inventory": {
+   "file": "inventory.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Unsold goods",
+   "kind": "num"
+  },
+  "receivables": {
+   "file": "receivables.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Owed by customers",
+   "kind": "num"
+  },
+  "goodwill": {
+   "file": "goodwill.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Paid extra when buying other companies",
+   "kind": "num"
+  },
+  "deferred_revenue": {
+   "file": "deferred_revenue.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Paid for by customers but not delivered yet",
+   "kind": "num"
+  },
+  "backlog": {
+   "file": "backlog.bin",
+   "group": "Balance sheet",
+   "unit": "$",
+   "about": "Signed contracts still to be delivered. Reported since 2018",
+   "kind": "num"
+  },
+  "shares": {
+   "file": "shares.bin",
+   "group": "Balance sheet",
+   "unit": "shares",
+   "about": "Shares that exist",
+   "kind": "num"
+  },
+  "shares_change": {
+   "file": "shares_change.bin",
+   "group": "Balance sheet",
+   "unit": "%",
+   "about": "Change in the number of shares over a year, ignoring splits",
+   "kind": "num"
+  },
+  "insiders.buyers": {
+   "file": "insiders_buyers.bin",
+   "group": "Insiders",
+   "unit": "people",
+   "about": "Officers and directors who bought on the open market in the past three months",
+   "kind": "num"
+  },
+  "insiders.bought": {
+   "file": "insiders_bought.bin",
+   "group": "Insiders",
+   "unit": "$",
+   "about": "What they spent",
+   "kind": "num"
+  },
+  "insiders.sold": {
+   "file": "insiders_sold.bin",
+   "group": "Insiders",
+   "unit": "$",
+   "about": "What insiders sold for in the past three months, outside preset plans",
+   "kind": "num"
+  },
+  "insiders.rare_buyers": {
+   "file": "insiders_rare_buyers.bin",
+   "group": "Insiders",
+   "unit": "people",
+   "about": "Buyers who hadn't bought in the same month of the two years before",
+   "kind": "num"
+  },
+  "ceo.bought": {
+   "file": "ceo_bought.bin",
+   "group": "Insiders",
+   "unit": "$",
+   "about": "What the CEO spent on shares in the past three months",
+   "kind": "num"
+  },
+  "report_days": {
+   "file": "report_days.bin",
+   "group": "Paperwork",
+   "unit": "days",
+   "about": "Days from year end to its latest annual report",
+   "kind": "num"
+  },
+  "report_slower": {
+   "file": "report_slower.bin",
+   "group": "Paperwork",
+   "unit": "days",
+   "about": "Days longer that took than the year before",
+   "kind": "num"
+  },
+  "amended": {
+   "file": "amended.bin",
+   "group": "Paperwork",
+   "unit": "yes/no",
+   "about": "Corrected a report in the past year",
+   "kind": "bool"
+  },
+  "reverse_split": {
+   "file": "reverse_split.bin",
+   "group": "Paperwork",
+   "unit": "yes/no",
+   "about": "Merged its shares to lift the price in the past three years",
+   "kind": "bool"
+  },
+  "tradable": {
+   "file": "tradable.bin",
+   "kind": "bool"
+  },
+  "fresh": {
+   "file": "fresh.bin",
+   "kind": "bool"
+  },
+  "next_return": {
+   "file": "next_return.bin",
+   "kind": "num"
+  },
+  "founder_then": {
+   "file": "founder_then.bin",
+   "kind": "bool"
+  }
+ }
+}
