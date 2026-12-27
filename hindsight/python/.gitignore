@@ -1,6 +1,0 @@
-panel.parquet
-tries.jsonl
-raw/
-work/
-.venv/
-__pycache__/

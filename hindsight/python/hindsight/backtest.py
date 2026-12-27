@@ -7,6 +7,7 @@ Signals use only what was public at a month's end. Returns come from the month a
 """
 import json
 import math
+import tempfile
 import time
 from functools import cached_property
 from pathlib import Path
@@ -164,12 +165,13 @@ _market = None
 def market(path=None):
     global _market
     if _market is None or path:
-        home = Path(__file__).parent.parent
-        path = path or home / "panel.parquet"
+        packed = Path(__file__).parent.parent.parent / "ask" / "data"
+        # kept with other temporary files, named after the data so an update gets a fresh copy
+        path = path or Path(tempfile.gettempdir()) / f"hindsight-{sum(f.stat().st_size for f in packed.glob('*'))}.parquet"
         if not Path(path).exists():
             print("Unpacking the data. This only happens once.")
             from .unpack import unpack
-            unpack(home.parent / "ask" / "data", path)
+            unpack(packed, path)
         _market = Market(path)
     return _market
 
