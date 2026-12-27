@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Test your own idea · Hindsight</title>
+  <meta name="description" content="Describe a kind of company and see how those stocks did, month by month since 2010, including the ones that died.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23257de0'/><path d='M7 21l6-6 4 4 8-10' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p class="back"><a href="../">Hindsight</a></p>
+    <h1>Test your own idea</h1>
+    <p>Describe a kind of company and see how those stocks did.</p>
+  </header>
+
+  <main>
+    <form id="ask">
+      <label for="query" class="hush">Your question</label>
+      <div class="box">
+        <textarea id="query" rows="3" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="problem"></textarea>
+        <ul id="suggest" role="listbox" hidden></ul>
+      </div>
+      <p id="problem" role="alert"></p>
+      <div class="row">
+        <button id="run" type="submit">Test it</button>
+        <button id="open-fields" type="button" class="quiet">What can I ask about?</button>
+        <span id="busy" role="status"></span>
+      </div>
+    </form>
+
+    <section id="fields" hidden>
+      <label for="find" class="hush">Find a field</label>
+      <input id="find" type="search" placeholder="Search, like cash or CEO" autocomplete="off">
+      <div id="field-list"></div>
+      <div id="grammar">
+        <p><code>and</code> <code>or</code> <code>not</code> <code>between 1 and 5</code> <code>in ('Energy', 'Utilities')</code> <code>+ - * /</code> <code>10%</code> <code>500M</code> <code>2B</code></p>
+        <p><code>rank(x)</code> where a company stands among all others, from 0 to 1. <code>rank(x, sector)</code> compares within its sector.</p>
+        <p><code>lag(x, 12)</code> the value 12 months ago. <code>change(x, 12)</code> how much it grew since. <code>known(x)</code> <code>or_zero(x)</code> <code>name_has('bank')</code></p>
+        <p>Add <code>with(from = 2015, to = 2020-06, rebalance = yearly, weight = market_cap, top = 50, by = cash / market_cap, cost = 0.5%)</code> to change how it's held.</p>
+      </div>
+    </section>
+
+    <section id="answer" hidden aria-live="polite"></section>
+
+  </main>
+
+  <footer>
+    <p id="about"></p>
+    <p>For research, not investment advice.</p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
